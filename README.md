@@ -59,3 +59,7 @@ npm run deploy
 ## 📄 许可证
 
 本项目采用 [MIT](LICENSE) 许可证。
+
+---
+
+> This project was created with the assistance of [Gemini CLI](https://github.com/google/gemini-cli).
